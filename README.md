@@ -10,4 +10,4 @@ my business card shows basic information about me and makes it easy for people t
 
 
 BOM:
-- $67
+- $2
